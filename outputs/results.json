@@ -1,0 +1,32 @@
+[
+  {
+    "image": "car3.jpg",
+    "make": "Hyundai",
+    "model": "Sonata Hybrid Sedan"
+  },
+  {
+    "image": "car4.jpg",
+    "make": "Honda",
+    "model": "Odyssey Minivan"
+  },
+  {
+    "image": "car5.jpg",
+    "make": "GMC",
+    "model": "Canyon Extended Cab"
+  },
+  {
+    "image": "car_pak7.jpg",
+    "make": "Hyundai",
+    "model": "Tucson SUV"
+  },
+  {
+    "image": "car_pak8.jpg",
+    "make": "Volkswagen",
+    "model": "Golf Hatchback"
+  },
+  {
+    "image": "car1.jpg",
+    "make": "Bentley",
+    "model": "Mulsanne Sedan"
+  }
+]
