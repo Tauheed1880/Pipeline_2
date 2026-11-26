@@ -1,32 +1,68 @@
 [
   {
+    "image": "car1.jpg",
+    "color": "green",
+    "color_confidence": 0.8291,
+    "make": "Bentley",
+    "make_confidence": 0.9569,
+    "model": "Mulsanne Sedan",
+    "model_confidence": 0.8826,
+    "damage": null,
+    "damage_confidence": null
+  },
+  {
     "image": "car3.jpg",
+    "color": "white",
+    "color_confidence": 0.764,
     "make": "Hyundai",
-    "model": "Sonata Hybrid Sedan"
+    "make_confidence": 0.5274,
+    "model": "Sonata Hybrid Sedan",
+    "model_confidence": 0.2559,
+    "damage": "rear-bumper-dent",
+    "damage_confidence": 0.2819
   },
   {
     "image": "car4.jpg",
+    "color": "grey",
+    "color_confidence": 0.4226,
     "make": "Honda",
-    "model": "Odyssey Minivan"
+    "make_confidence": 0.8625,
+    "model": "Odyssey Minivan",
+    "model_confidence": 0.4324,
+    "damage": "bonnet-dent",
+    "damage_confidence": 0.4072
   },
   {
     "image": "car5.jpg",
+    "color": "beige",
+    "color_confidence": 0.4136,
     "make": "GMC",
-    "model": "Canyon Extended Cab"
+    "make_confidence": 0.6122,
+    "model": "Canyon Extended Cab",
+    "model_confidence": 0.6019,
+    "damage": "boot-dent",
+    "damage_confidence": 0.3385
   },
   {
     "image": "car_pak7.jpg",
+    "color": "beige",
+    "color_confidence": 0.3226,
     "make": "Hyundai",
-    "model": "Tucson SUV"
+    "make_confidence": 0.8121,
+    "model": "Tucson SUV",
+    "model_confidence": 0.4784,
+    "damage": "bonnet-dent",
+    "damage_confidence": 0.7152
   },
   {
     "image": "car_pak8.jpg",
+    "color": "beige",
+    "color_confidence": 0.3676,
     "make": "Volkswagen",
-    "model": "Golf Hatchback"
-  },
-  {
-    "image": "car1.jpg",
-    "make": "Bentley",
-    "model": "Mulsanne Sedan"
+    "make_confidence": 0.995,
+    "model": "Golf Hatchback",
+    "model_confidence": 0.995,
+    "damage": "Front-windscreen-damage",
+    "damage_confidence": 0.6635
   }
 ]
